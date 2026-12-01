@@ -1,4 +1,4 @@
-kolichestvo = 0
+kolich = 0
 
 for chislo in range (100, 10000):
     stroka = str (chislo)
@@ -10,6 +10,6 @@ for chislo in range (100, 10000):
             break
 
     if raznye:
-        kolichestvo += 1
+        kolich += 1
 
-print (kolichestvo)
+print (kolich)

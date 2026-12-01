@@ -1,8 +1,8 @@
-def sortirovka (stroka):
+def sort (stroka):
     chisla = stroka.split ()
     chisla.sort (key=float)
     return " ".join (chisla)
 
 
 stroka = input ("Введите числа через пробел: ")
-print (sortirovka (stroka))
+print (sort (stroka))
