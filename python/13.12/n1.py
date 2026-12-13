@@ -1,0 +1,1 @@
+print(f"“Don't let the noise of others' opinions\n{"and drown out your own inner voice.”"}\n\t\t\t\t{"Steve Jobs"}")
