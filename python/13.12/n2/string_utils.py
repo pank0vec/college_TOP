@@ -1,9 +1,10 @@
 def to_upper(text):
     return text.upper()
 
-def return_chers(text):
+
+def count_chars(text):
     return len(text)
 
-def is_palidrone(word):
-    cleanned = word.replace(" ","").lower()
-    return cleanned[::-1] == cleanned
+
+def is_palindrome(word):
+    return word[::-1] == word
